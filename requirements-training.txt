@@ -1,0 +1,7 @@
+# Only needed to RUN train_and_save.py locally/in Colab (training step).
+# The deployed Streamlit app does NOT need these - it only needs requirements.txt.
+tensorflow
+pandas
+numpy
+scikit-learn
+joblib
